@@ -7,7 +7,7 @@ public class Torre {
         Stack<Integer> destino = new Stack<>();
         Stack<Integer> auxiliar = new Stack<>();
 
-
+        original.push(4);
         original.push(3);
         original.push(2);
         original.push(1);
